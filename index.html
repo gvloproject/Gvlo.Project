@@ -13,7 +13,6 @@
     <style>
         body { font-family: 'Plus Jakarta Sans', sans-serif; scroll-behavior: smooth; }
         .glass-nav { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(0,0,0,0.05); }
-        .tab-btn.active { background-color: #18181b; color: white; }
         .project-card { transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
         .project-card:hover { transform: translateY(-10px); }
         .gradient-bg { background: linear-gradient(135deg, #f9fafb 0%, #f3f4f6 100%); }
@@ -21,7 +20,7 @@
 </head>
 <body class="bg-white text-zinc-900">
 
-    <!-- Navigation -->
+    <!-- Navigasi -->
     <nav class="fixed w-full z-50 glass-nav">
         <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
             <div class="text-2xl font-extrabold tracking-tighter cursor-pointer" onclick="window.scrollTo(0,0)">
@@ -44,7 +43,6 @@
                 <h1 class="text-5xl md:text-7xl font-extrabold mt-4 mb-6 tracking-tighter leading-tight text-zinc-900">
                     Creative <span class="text-zinc-400">&</span> Aesthetic Visual Design.
                 </h1>
-                <!-- Perkenalan yang diperbarui -->
                 <p class="text-xl text-zinc-500 max-w-lg mb-8 leading-relaxed">
                     Halo! Saya seorang Freelance Graphic Designer yang berfokus pada desain visual yang komunikatif serta menciptakan solusi kreatif yang fungsional dan menarik untuk usaha kalian.
                 </p>
@@ -71,56 +69,88 @@
         </div>
     </section>
 
-    <!-- Portfolio Section -->
+    <!-- Portfolio Section (Kelompok Tahun 2025) -->
     <section id="portfolio" class="py-24 px-6 bg-zinc-50">
         <div class="max-w-7xl mx-auto">
             <div class="text-center mb-16">
-                <h2 class="text-4xl font-extrabold tracking-tighter mb-4 text-zinc-900">Kategori Karya</h2>
-                <div class="flex flex-wrap justify-center gap-2 mt-8" id="filter-container">
-                    <button onclick="filterSelection('all')" class="tab-btn active px-6 py-2 rounded-full border border-zinc-200 font-bold text-sm transition-all">Semua</button>
-                    <button onclick="filterSelection('branding')" class="tab-btn px-6 py-2 rounded-full border border-zinc-200 font-bold text-sm transition-all">Branding & Logo</button>
-                    <button onclick="filterSelection('digital')" class="tab-btn px-6 py-2 rounded-full border border-zinc-200 font-bold text-sm transition-all">Digital Feed</button>
-                    <button onclick="filterSelection('illustration')" class="tab-btn px-6 py-2 rounded-full border border-zinc-200 font-bold text-sm transition-all">Illustration</button>
-                    <button onclick="filterSelection('photo')" class="tab-btn px-6 py-2 rounded-full border border-zinc-200 font-bold text-sm transition-all">Photography</button>
-                </div>
+                <h2 class="text-4xl md:text-5xl font-extrabold tracking-tighter mb-4 text-zinc-900">Koleksi Karya 2025</h2>
+                <p class="text-zinc-500 max-w-2xl mx-auto">Kumpulan proyek kreatif pilihan yang dikerjakan sepanjang tahun 2025, mencakup branding, ilustrasi, desain digital, dan fotografi.</p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
-                <!-- Proyek: Breaadou (Branding) -->
-                <div class="project-card branding bg-white rounded-3xl overflow-hidden shadow-sm border border-zinc-100">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Project: Breaadou -->
+                <div class="project-card bg-white rounded-3xl overflow-hidden shadow-sm border border-zinc-100">
                     <div class="aspect-square bg-zinc-200 overflow-hidden">
                         <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=600" alt="Logo Breaadou" class="w-full h-full object-cover">
                     </div>
                     <div class="p-6">
-                        <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Proyek Personal</span>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Branding</span>
                         <h3 class="text-xl font-bold mt-1 text-zinc-900">Breaadou Logo</h3>
-                        <p class="text-sm text-zinc-500 mt-2">Desain logo untuk usaha kue dan variasi roti tawar.</p>
+                        <p class="text-sm text-zinc-500 mt-2">Desain logo untuk usaha makanan kue dan variasi roti tawar.</p>
                     </div>
                 </div>
 
-                <!-- Proyek: JETE Indonesia (Digital) -->
-                <div class="project-card digital bg-white rounded-3xl overflow-hidden shadow-sm border border-zinc-100">
+                <!-- Project: JETE Indonesia -->
+                <div class="project-card bg-white rounded-3xl overflow-hidden shadow-sm border border-zinc-100">
                     <div class="aspect-square bg-zinc-200 overflow-hidden">
                         <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=600" alt="Media Sosial JETE" class="w-full h-full object-cover">
                     </div>
                     <div class="p-6">
-                        <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Media Sosial</span>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Digital Content</span>
                         <h3 class="text-xl font-bold mt-1 text-zinc-900">JETE x Doran</h3>
-                        <p class="text-sm text-zinc-500 mt-2">Desain postingan Instagram feed dan story untuk promosi gadget.</p>
+                        <p class="text-sm text-zinc-500 mt-2">Desain postingan Instagram feed dan story untuk promosi produk JETE.</p>
                     </div>
                 </div>
 
-                <!-- Proyek: Matcha Mascot (Illustration) -->
-                <div class="project-card illustration bg-white rounded-3xl overflow-hidden shadow-sm border border-zinc-100">
+                <!-- Project: Mjo Digital -->
+                <div class="project-card bg-white rounded-3xl overflow-hidden shadow-sm border border-zinc-100">
+                    <div class="aspect-square bg-zinc-200 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=600" alt="Mjo Digital Feeds" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Digital Content</span>
+                        <h3 class="text-xl font-bold mt-1 text-zinc-900">Mjo Digital Feeds</h3>
+                        <p class="text-sm text-zinc-500 mt-2">Konten edukasi media sosial terkait pembahasan AI.</p>
+                    </div>
+                </div>
+
+                <!-- Project: Matcha Drink Mascot -->
+                <div class="project-card bg-white rounded-3xl overflow-hidden shadow-sm border border-zinc-100">
                     <div class="aspect-square bg-zinc-200 overflow-hidden">
                         <img src="https://images.unsplash.com/photo-1582718039702-a295574fdc7c?q=80&w=600" alt="Maskot Matcha" class="w-full h-full object-cover">
                     </div>
                     <div class="p-6">
-                        <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Ilustrasi</span>
-                        <h3 class="text-xl font-bold mt-1 text-zinc-900">Matcha Drink Mascot</h3>
-                        <p class="text-sm text-zinc-500 mt-2">Karakter matcha dengan ekspresi ceria untuk usaha minuman.</p>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Illustration</span>
+                        <h3 class="text-xl font-bold mt-1 text-zinc-900">Matcha Mascot</h3>
+                        <p class="text-sm text-zinc-500 mt-2">Desain maskot karakter matcha ceria untuk usaha minuman.</p>
                     </div>
                 </div>
+
+                <!-- Project: Pikuro -->
+                <div class="project-card bg-white rounded-3xl overflow-hidden shadow-sm border border-zinc-100">
+                    <div class="aspect-square bg-zinc-200 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1572375927083-07974453530e?q=80&w=600" alt="Pikuro Character" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Illustration</span>
+                        <h3 class="text-xl font-bold mt-1 text-zinc-900">Pikuro Character</h3>
+                        <p class="text-sm text-zinc-500 mt-2">Desain ilustrasi karakter kustom untuk stiker digital.</p>
+                    </div>
+                </div>
+
+                <!-- Project: Photography -->
+                <div class="project-card bg-white rounded-3xl overflow-hidden shadow-sm border border-zinc-100">
+                    <div class="aspect-square bg-zinc-200 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1493863641943-9b68992a8d07?q=80&w=600" alt="Photography Collection" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Photography</span>
+                        <h3 class="text-xl font-bold mt-1 text-zinc-900">Commercial Photography</h3>
+                        <p class="text-sm text-zinc-500 mt-2">Eksplorasi visual melalui lensa untuk produk dan lifestyle.</p>
+                    </div>
+                </div>
+
             </div>
         </div>
     </section>
@@ -203,31 +233,5 @@
         <p>&copy; 2025 gvlo.project | Malang, Indonesia.</p>
     </footer>
 
-    <script>
-        function filterSelection(category) {
-            const cards = document.getElementsByClassName("project-card");
-            const buttons = document.getElementsByClassName("tab-btn");
-            for (let btn of buttons) {
-                btn.classList.remove("active");
-                if (btn.innerText.toLowerCase().includes(category) || (category === 'all' && btn.innerText === 'Semua')) {
-                    btn.classList.add("active");
-                }
-            }
-            for (let card of cards) {
-                if (category === "all") {
-                    card.style.display = "block";
-                    setTimeout(() => card.style.opacity = "1", 10);
-                } else {
-                    if (card.classList.contains(category)) {
-                        card.style.display = "block";
-                        setTimeout(() => card.style.opacity = "1", 10);
-                    } else {
-                        card.style.opacity = "0";
-                        setTimeout(() => card.style.display = "none", 300);
-                    }
-                }
-            }
-        }
-    </script>
 </body>
 </html>
