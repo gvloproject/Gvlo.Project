@@ -40,12 +40,13 @@
     <section id="home" class="pt-40 pb-20 px-6">
         <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
             <div class="flex-1">
-                <span class="text-zinc-400 font-bold uppercase tracking-widest text-sm">Portfolio 2025</span>
+                <span class="text-zinc-400 font-bold uppercase tracking-widest text-sm">Galery Portfolio</span>
                 <h1 class="text-5xl md:text-7xl font-extrabold mt-4 mb-6 tracking-tighter leading-tight text-zinc-900">
                     Creative <span class="text-zinc-400">&</span> Aesthetic Visual Design.
                 </h1>
+                <!-- Perkenalan yang diperbarui -->
                 <p class="text-xl text-zinc-500 max-w-lg mb-8 leading-relaxed">
-                    Halo! Saya Gracia Violetta Wibowo, desainer grafis freelance yang berfokus pada solusi kreatif yang fungsional dan menarik.
+                    Halo! Saya seorang Freelance Graphic Designer yang berfokus pada desain visual yang komunikatif serta menciptakan solusi kreatif yang fungsional dan menarik untuk usaha kalian.
                 </p>
                 <div class="flex gap-4">
                     <a href="#portfolio" class="bg-zinc-900 text-white px-8 py-4 rounded-full font-bold shadow-xl shadow-zinc-200 hover:scale-105 transition-transform">Lihat Karya</a>
@@ -85,8 +86,7 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
-                
-                <!-- Project: Breaadou (Branding) -->
+                <!-- Proyek: Breaadou (Branding) -->
                 <div class="project-card branding bg-white rounded-3xl overflow-hidden shadow-sm border border-zinc-100">
                     <div class="aspect-square bg-zinc-200 overflow-hidden">
                         <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=600" alt="Logo Breaadou" class="w-full h-full object-cover">
@@ -98,7 +98,7 @@
                     </div>
                 </div>
 
-                <!-- Project: JETE Indonesia (Digital) -->
+                <!-- Proyek: JETE Indonesia (Digital) -->
                 <div class="project-card digital bg-white rounded-3xl overflow-hidden shadow-sm border border-zinc-100">
                     <div class="aspect-square bg-zinc-200 overflow-hidden">
                         <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=600" alt="Media Sosial JETE" class="w-full h-full object-cover">
@@ -110,7 +110,7 @@
                     </div>
                 </div>
 
-                <!-- Project: Matcha Mascot (Illustration) -->
+                <!-- Proyek: Matcha Mascot (Illustration) -->
                 <div class="project-card illustration bg-white rounded-3xl overflow-hidden shadow-sm border border-zinc-100">
                     <div class="aspect-square bg-zinc-200 overflow-hidden">
                         <img src="https://images.unsplash.com/photo-1582718039702-a295574fdc7c?q=80&w=600" alt="Maskot Matcha" class="w-full h-full object-cover">
@@ -121,43 +121,6 @@
                         <p class="text-sm text-zinc-500 mt-2">Karakter matcha dengan ekspresi ceria untuk usaha minuman.</p>
                     </div>
                 </div>
-
-                <!-- Project: Mjo Digital (Digital) -->
-                <div class="project-card digital bg-white rounded-3xl overflow-hidden shadow-sm border border-zinc-100">
-                    <div class="aspect-square bg-zinc-200 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=600" alt="Mjo Digital AI" class="w-full h-full object-cover">
-                    </div>
-                    <div class="p-6">
-                        <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Desain Konten</span>
-                        <h3 class="text-xl font-bold mt-1 text-zinc-900">Mjo Digital Feed</h3>
-                        <p class="text-sm text-zinc-500 mt-2">Desain konten edukasi seputar teknologi AI untuk Instagram.</p>
-                    </div>
-                </div>
-
-                <!-- Project: Pikuro (Illustration) -->
-                <div class="project-card illustration bg-white rounded-3xl overflow-hidden shadow-sm border border-zinc-100">
-                    <div class="aspect-square bg-zinc-200 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1572375927083-07974453530e?q=80&w=600" alt="Karakter Pikuro" class="w-full h-full object-cover">
-                    </div>
-                    <div class="p-6">
-                        <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Stiker Kustom</span>
-                        <h3 class="text-xl font-bold mt-1 text-zinc-900">Pikuro Character</h3>
-                        <p class="text-sm text-zinc-500 mt-2">Desain ilustrasi karakter kustom untuk dijadikan stiker digital.</p>
-                    </div>
-                </div>
-
-                <!-- Project: Photography (Photo) -->
-                <div class="project-card photo bg-white rounded-3xl overflow-hidden shadow-sm border border-zinc-100">
-                    <div class="aspect-square bg-zinc-200 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1493863641943-9b68992a8d07?q=80&w=600" alt="Karya Fotografi" class="w-full h-full object-cover">
-                    </div>
-                    <div class="p-6">
-                        <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Gaya Hidup</span>
-                        <h3 class="text-xl font-bold mt-1 text-zinc-900">Portrait & Product</h3>
-                        <p class="text-sm text-zinc-500 mt-2">Koleksi karya fotografi estetik untuk berbagai kebutuhan komersial.</p>
-                    </div>
-                </div>
-
             </div>
         </div>
     </section>
@@ -241,20 +204,15 @@
     </footer>
 
     <script>
-        // Logika Filtering Portfolio
         function filterSelection(category) {
             const cards = document.getElementsByClassName("project-card");
             const buttons = document.getElementsByClassName("tab-btn");
-            
-            // Perbarui Tombol Aktif
             for (let btn of buttons) {
                 btn.classList.remove("active");
                 if (btn.innerText.toLowerCase().includes(category) || (category === 'all' && btn.innerText === 'Semua')) {
                     btn.classList.add("active");
                 }
             }
-
-            // Perbarui Tampilan Card
             for (let card of cards) {
                 if (category === "all") {
                     card.style.display = "block";
